@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cronograma Capilar</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header class="header">
+      <div id="title">
+        <div id="img">
+    <img  src="https://img.icons8.com/color/48/hello-kitty.png" alt="hello-kitty"/></div>
+        <h1>Cronograma Capilar</h1>
+        
+      </div>
+    </header>
+
+    <div class="paragrafo">
+      <p><input type="checkbox" id="task1" class="caixa"> Domingo finalização</p>
+      <p><input type="checkbox" id="task2" class="caixa"> Segunda umectação</p>
+      <p><input type="checkbox" id="task3" class="caixa"> Terça finalização</p>
+      <p><input type="checkbox" id="task4" class="caixa"> Quarta óleo</p>
+      <p><input type="checkbox" task5 class="caixa"> Quinta penteado</p>
+      <p><input type="checkbox" id="task6" class="caixa"> Sexta umectação</p>
+      <p><input type="checkbox" id="task7" class="caixa"> Sábado hidratação com creme</p>
+      <p><input type="checkbox" id="task8" class="caixa"> Sábado acidificação</p>
+      <p><input type="checkbox" id="task9" class="caixa"> Queratina 1 vez no mês</p>
+   
+    </div>
+<img width="64" height="64" src="https://img.icons8.com/dusk/64/kuromi.png" alt="kuromi"/>
+    <button id="botao-completo" disabled>Completo</button>
+  </div>
+
+  <script>
+    const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+    const botao = document.getElementById('botao-completo');
+
+    function verificarTodosMarcados() {
+      const todosMarcados = [...checkboxes].every(cb => cb.checked);
+      botao.disabled = !todosMarcados;
+    }
+
+    checkboxes.forEach(cb => {
+      cb.addEventListener('change', verificarTodosMarcados);
+    });
+
+    botao.addEventListener('click', () => {
+      window.location.href = 'parabens.html';
+      setTimeout(() => {
+        window.location.href = window.location.pathname;
+      }, 3000);
+    });
+  </script>
+
+  <script>
+document.addEventListener("DOMContentLoaded", () => {
+  // Pega todas as checkboxes da página
+  const checkboxes = document.querySelectorAll("input[type='checkbox']");
+
+  checkboxes.forEach(checkbox => {
+    // Carrega estado salvo
+    const saved = localStorage.getItem(checkbox.id);
+    if (saved !== null) {
+      checkbox.checked = saved === "true";
+    }
+
+    // Salva estado quando o usuário clica
+    checkbox.addEventListener("change", () => {
+      localStorage.setItem(checkbox.id, checkbox.checked);
+    });
+  });
+
+  // Se tiver algum botão de reset, você pode usar assim:
+  const resetBtn = document.getElementById("resetBtn");
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      checkboxes.forEach(checkbox => {
+        checkbox.checked = false;
+        localStorage.removeItem(checkbox.id);
+      });
+    });
+  }
+});
+</script>
+
+</body>
+</html>

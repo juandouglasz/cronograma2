@@ -1,0 +1,77 @@
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, hsl(0, 100%, 72%), #dfcacab7);
+  font-family: 'Comfortaa', cursive;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.container {
+  border: 3px solid white;
+  border-radius: 16px;
+  padding: 40px 20px;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+  color: white;
+}
+
+/* Título */
+.header h1 {
+  color: #fc9fdd;
+  -webkit-text-stroke: 0.6px #181317;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+/* Lista de tarefas */
+.paragrafo p {
+  margin: 12px 0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* Checkbox */
+.caixa {
+  accent-color: rgb(255, 0, 128);
+  width: 20px;
+  height: 20px;
+}
+
+/* Botão */
+button {
+  background-color: #fa96e4;
+  color: rgb(255, 244, 244);
+  border-radius: 30px;
+  display: block;
+  margin: 40px auto 0;
+  padding: 20px 60px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  font-size: 16px;
+  border: none;
+}
+
+button:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 20px rgba(98, 0, 234, 0.4);
+}
+
+button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+  color: #666;
+}
+
+#img {
+  padding-top: 70px;
+}

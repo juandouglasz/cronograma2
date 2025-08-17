@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="final.css">
+</head>
+<body>
+
+  <header class="foto">
+    <h1>Parabens</h1> 
+    <img width="50" height="50" src="https://img.icons8.com/ios-glyphs/50/hello-kitty.png" alt="hello-kitty"/>
+  </header> 
+
+  <div class="paragrafo">
+    <p>Você completou sua jornada</p>
+    <p>Do seu cronograma capilar</p>
+  </div>
+
+  <!-- Confetti Script -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+  <script>
+    window.onload = () => {
+      confetti({
+        particleCount: 150,
+        spread: 90,
+        origin: { y: 0.6 }
+      });
+    };
+  </script>
+
+</body>
+</html>

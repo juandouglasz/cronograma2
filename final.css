@@ -1,0 +1,13 @@
+body {
+  display: flex;
+  height: 100vh;
+  background: linear-gradient(to bottom, #f543d7, #ff0095ee);
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.foto {
+  display: flex;
+  align-items: center;
+}
